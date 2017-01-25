@@ -1,5 +1,5 @@
 <body>
-<h3 align="center"><b>Big Data Analytics and APplications Lab Assignment 1</b></h3>
+<h3 align="center"><b>Big Data Analytics and Applications Lab Assignment 1</b></h3>
 <hr\>
 <b>Class Id:</b> 23 <br>
 <b>Student Id:</b> 16230843 <br>
