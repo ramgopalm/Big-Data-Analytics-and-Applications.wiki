@@ -15,7 +15,9 @@
 
 <h3><b>Tasks Description:</b></h3>
 
-<p>* Created repository for Big data Analytics and Applications and created both source and documentation folders under lab assignment 1.Included the solution for chimpanzee problem from problem set 1 in documentation folder.</p>
+<p>* Created repository for Big data Analytics and Applications and created both source and documentation folders under lab assignment 1.</p>
+
+<p>* Included the solution for chimpanzee problem from problem set 1 in documentation folder.</p>
 
 <p>* Following screenshot is the lab assignment folder under repository.</p>
 
