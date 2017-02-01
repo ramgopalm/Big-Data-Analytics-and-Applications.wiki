@@ -29,7 +29,7 @@
 
 <p>* Following line indicates the file opening through sparkcontext object.</p>
 
-<p align="center"><b>Opening file</b></p></br>
+<p align="center"><b>Opening file</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/Opening_file_code.jpg)
 
 <p>* Applied three different transformations on RDDs. They are map, reduceByKey and sortBy.</p>
@@ -37,29 +37,29 @@
 <p>* reduceByKey(): It reduces the pairs based on keys.</p>
 <p>* sortBy(): It sorts the RDD based on the value.</p>
 
-<p align="center"><b>Transformations</b></p></br>
+<p align="center"><b>Transformations</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/Transformations_code.jpg)
 
 <p>* Applied two actions on the RDDs.</p>
 <p>* SaveAsTextFile(): It saves the rdd to a text file.</p>
 <p>* first(): It returns the first key value pair from sorted RDD.</p>
 
-<p align="center"><b>Actions</b></p></br>
+<p align="center"><b>Actions</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/Actions_code.jpg)
 
 <p>* Following image shows the sorted file based on maximum number of orders from a customer.</p>
 
-<p align="center"><b>Sorted File</b></p></br>
+<p align="center"><b>Sorted File</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/Sorted_file.JPG)
 
 <p>* Following image shows the output printed on console with customer with more number of orders.</p>
 
-<p align="center"><b>Action output on console.</b></p></br>
+<p align="center"><b>Action output on console.</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/Print_first_element.JPG)
 
 <p>* Use case explained in map reduce format below.</p>
 
-<p align="center"><b>use case in map reduce format</b></p></br>
+<p align="center"><b>use case in map reduce format</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/Flow_Diagram.JPG)
 
 
