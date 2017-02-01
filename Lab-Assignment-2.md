@@ -18,29 +18,49 @@
 
 <p>* Following screenshots will explain the flow of the use case.</p>
 
-<p align="center"><b></b></p>
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%201/Documentation/Github.JPG)
+<p>* Source code of the use case.</p>
+<p align="center"><b>Code</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/Code.JPG)
 
-<p>* Created 6 issues, 3 iterations, board and burndown chart. Following are the screenshots.</p>
+<p>* Source file contains the orders information. It contains mailid, country and state code. We are concerned only with customer mail id from the given data.</p>
 
-<p align="center"><b>Increments</b></p>
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%201/Documentation/Increments.JPG)
+<p align="center"><b>Input: Orders file</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/orders_file.JPG)
 
+<p>* Following line indicates the file opening through sparkcontext object.</p>
 
-<p align="center"><b>Issues</b></p></br>
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%201/Documentation/Issues.JPG)
+<p align="center"><b>Opening file</b></p></br>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/Opening_file_code.jpg)
 
-<p align="center"><b>Board</b></p></br>
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%201/Documentation/board.JPG)
+<p>* Applied three different transformations on RDDs. They are map, reduceByKey and sortBy.</p>
+<p>* map(): It maps the customer mail id to 1 by splitting the each line in file based on tab separation.</p>
+<p>* reduceByKey(): It reduces the pairs based on keys.</p>
+<p>* sortBy(): It sorts the RDD based on the value.</p>
 
-<p align="center"><b>Burndown chart for Increment 1</b></p></br>
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%201/Documentation/Burndown_chart_for_increment_1.JPG)
+<p align="center"><b>Transformations</b></p></br>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/Transformations_code.jpg)
 
-<p align="center"><b>Burndown chart for Increment 2</b></p></br>
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%201/Documentation/Burndown_chart_for_increment_2.JPG)
+<p>* Applied two actions on the RDDs.</p>
+<p>* SaveAsTextFile(): It saves the rdd to a text file.</p>
+<p>* first(): It returns the first key value pair from sorted RDD.</p>
 
-<p align="center"><b>Burndown chart for Increment 3</b></p></br>
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%201/Documentation/Burndown_chart_for_increment_3.JPG)
+<p align="center"><b>Actions</b></p></br>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/Actions_code.jpg)
+
+<p>* Following image shows the sorted file based on maximum number of orders from a customer.</p>
+
+<p align="center"><b>Sorted File</b></p></br>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/Sorted_file.JPG)
+
+<p>* Following image shows the output printed on console with customer with more number of orders.</p>
+
+<p align="center"><b>Action output on console.</b></p></br>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/Print_first_element.JPG)
+
+<p>* Use case explained in map reduce format below.</p>
+
+<p align="center"><b>use case in map reduce format</b></p></br>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%202/Documentation/Flow_Diagram.JPG)
 
 
 </body>
