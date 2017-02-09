@@ -39,14 +39,14 @@
 <p align="center"><b>K-Means Source code</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%203/Documentation/KMeans_code.JPG)
 
-<p>* Following image shows the output from K-Means algorithm. We can identify the data is classified to three classes. Three classes are 0,1 and 2.</p>
+<p>* Following image shows the output from K-Means algorithm. We can identify the data is classified to three classes. Three classes are 0,1 and 2.I have highlighted the different classes with different colors.</p>
 
 <p align="center"><b>K-Means output</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%203/Documentation/KMeans_output.JPG)
-
+<hr\>
 <h3>Task 2</h3>
 <p>* Build a simple application to give the summary of a video by using Clarifai API. Using OpenImg Library to the key-frame images from the clarifai API.</p>
-
+<hr\>
 
 <p>* I have taken a sample video and i have given this video as input to KeyFrameDetection source file and it divides the frames and identifies major differential frames among all the frames.Following screenshots corresponds to generated frames and generated major frames.</p>
 
@@ -57,7 +57,7 @@
 <p align="center"><b>Generated MainFrames</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%203/Documentation/Generated_mainframes.JPG)
 
-<p>* Generated Mainframes were given to ImageAnnotation code and by using clarifai api,major contents of the mainframes will be identified.Following is the screenshot of the ImageAnnotation code and it contains clarifai api.</p>
+<p>* Generated Mainframes were given to ImageAnnotation code and by using clarifai api,major contents of the mainframes will be identified.Following is the screenshot of the ImageAnnotation code and it contains clarifai api. Highlighted code indicates the process of saving text from clarifai api to a text file to obtain wordcount summary.</p>
 
 <p align="center"><b>ImageAnnotation source code</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%203/Documentation/ImageAnnotation_code.JPG)
