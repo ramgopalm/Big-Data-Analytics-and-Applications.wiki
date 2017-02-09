@@ -9,12 +9,15 @@
 
 
 <hr\>
-<h3>Task1:</h3>
+<h2>Task1:</h2>
 <p> 1. Implement to build a linear regression model for selected two parameters for chimpanzee’s daily movement, activities and interaction. Define your own datasets.</p>
 <p> 2. Implement K-Means clustering for the clusters of the chimpanzee’s activities. Define your own data sets.</p>
 <hr\>
 
-<p>* Source file contains the information of two features related to chimpanzees. They are position corresponding to the chimpanzee in the zoo and second parameter is the sleeping coefficient. Based on out observation, chimpanzees will sleep at some places. So based on the place coefficient, sleeping coefficient will vary. Following two columns of data represent two variables corresponding to chimpanzees. First one is place coefficient and second one is sleeping coefficient</p>
+<p>* Source file contains the information of two features related to chimpanzees. 
+* They are position corresponding to the chimpanzee in the zoo and second parameter is the sleeping coefficient. 
+* Based on out observation, chimpanzees will sleep at some places. So sleeping coefficient will vary based on place coefficient. 
+* Following two columns of data represent two variables corresponding to chimpanzees. First one is place coefficient and second one is sleeping coefficient</p>
 
 <p align="center"><b>Input file</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%203/Documentation/LinearRegression_input.JPG)
