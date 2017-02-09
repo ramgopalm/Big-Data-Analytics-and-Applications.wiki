@@ -7,7 +7,6 @@
 
 <hr\>
 
-<h3><p>Tasks of this lab assignment:<br></p></h3>
 
 <hr\>
 <h3>Task1:</h3>
