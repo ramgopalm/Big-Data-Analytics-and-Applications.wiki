@@ -48,6 +48,7 @@
 <hr\>
 <h3>Task 2</h3>
 * Build a simple application to give the summary of a video by using Clarifai API. Using OpenImg Library to the key-frame images from the clarifai API.
+
 <hr\>
 
 * I have taken a sample video and i have given this video as input to KeyFrameDetection source file and it divides the frames and identifies major differential frames among all the frames.Following screenshots corresponds to generated frames and generated major frames.
