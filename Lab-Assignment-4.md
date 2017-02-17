@@ -15,7 +15,7 @@ In  the  Wiki  Page,  include  a  brief  description  of  your  dataset  and  pu
 <hr\>
 
 * I have taken animals images and trained the model.
-* Training images contains `four classes 'elephant','tiger','giraffe' and 'lion'. Each class contains 12 images.
+* Training images contains four classes 'elephant','tiger','giraffe' and 'lion'. Each class contains 12 images.
 * Following folder structures indicate the training data for the model.
 
 <p align="center"><b>Training data</b></p>
@@ -32,7 +32,7 @@ In  the  Wiki  Page,  include  a  brief  description  of  your  dataset  and  pu
 <p align="center"><b>K-Means Implementation</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%204/Documentation/Kmeans.JPG)
 
-* Based on the generated clusters, Histograms were generated. After the generation of histograms, Decision tree algorithm is applied on the data to generate the decision tree.
+* Based on the generated clusters, Histograms were generated. After the generation of histograms, Decision tree algorithm was applied on the data to save the decision tree model.
 
 <p align="center"><b>Decision Tree Implementation</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%204/Documentation/Decision_tree.JPG)
