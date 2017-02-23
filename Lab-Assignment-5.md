@@ -65,7 +65,7 @@
 <p align="center"><b>Client </b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%205/Documentation/webpage_running_on_server.JPG)
 
-* Following images indicate the predictions on the client side based on the executions on the server.
+* My training model has an accuracy of 70%, so there were some wrong predictions as well. But I have included only the screenshots for correct predictions. Following images indicate the predictions on the client side based on the executions on the server.
 
 <p align="center"><b>Elephant Prediction</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%205/Documentation/Elephant_prediction.JPG)
