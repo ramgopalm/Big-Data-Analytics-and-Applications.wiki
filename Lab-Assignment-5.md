@@ -20,7 +20,7 @@
 
 
 <p align="center"><b>Training data</b></p>
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%205/Documentation/Training_data.JPG)
 
 
 * Four image categories are taken in the source code. They are "elephant","giraffe","lion","tiger".
@@ -31,79 +31,84 @@
 * Generated data was saved under 'features','clusters','clusterCenters','histograms' and 'nbmodel' folders. 
 
 <p align="center"><b>Saved models</b></p>
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%205/Documentation/Generated_models.JPG)
 
 * Test data contains the same four classes and each class contains 5 images.
 
 <p align="center"><b>Test Data</b></p>
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%205/Documentation/Test_data.JPG)
 
 
 * Following confusion matrix and an accuracy of 70% was recorded from this task.
 
 <p align="center"><b>Confusion Matrix and Accuracy</b></p>
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%205/Documentation/confusion_matrix_accuracy.JPG)
 
+<hr\>
 <hr\>
 <h2>Task 2:</h2>
 <p> Write a client application using the Spark API to connecting between Spark and your client. Your client can be either Web application or Android application. Refer to Tutorial 5 Spark API tutorial. </p>
+<hr\>
 <hr\>
 
 * To implement the client application for spark, we need to run the server initially. Following screenshot indicates the server running and waiting for the process.
 
 <p align="center"><b>Running Server</b></p>
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%205/Documentation/Running_server.JPG)
 
 
 * By using superstatic from the command prompt, we can run the web page on server.
 
 <p align="center"><b>Superstatic command </b></p>
-![]() 
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%205/Documentation/superstatic_command.JPG) 
 
 <p align="center"><b>Client </b></p>
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%205/Documentation/webpage_running_on_server.JPG)
 
 * Following images indicate the predictions on the client side based on the executions on the server.
 
-<p align="center"><b>Test Data</b></p>
-![]()
+<p align="center"><b>Elephant Prediction</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%205/Documentation/Elephant_prediction.JPG)
 
-<p align="center"><b>Test Data</b></p>
-![]()
+<p align="center"><b>Giraffe Prediction</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%205/Documentation/Giraffe_prediction.JPG)
 
-<p align="center"><b>Test Data</b></p>
-![]()
+<p align="center"><b>Lion Prediction</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%205/Documentation/Lion_prediction.JPG)
 
 
 * Following image indicates the corresponding output on server console.
 
 <p align="center"><b>Server console</b></p>
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%205/Documentation/Running_server.JPG)
 
+<hr\>
 <hr\>
 <h2>Task 3:</h2>
 <p> Build a simple application to have a conversion using Google Conversation Actions API about the summary you had generated about your video. Refer to Tutorial 5 Conversion Actions API tutorial. </p>
 <hr\>
+<hr\>
+
 
 * To implement the conversation actions api, we need to start by creating a agent in api.ai. Then we need to create the corresponding Intents and Entities for the agent.
 
 <p align="center"><b>Intents on the agent </b></p>
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%205/Documentation/Intents_created.JPG)
 
 
 <p align="center"><b>Entities on the agent </b></p>
-![]() 
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%205/Documentation/entities_created.JPG) 
 
 * After training the model with the video summary requirements, we need to launch the application to the google web simulator. We can check the created application with voice and response in web simulator.Following screenshots indicate the web simulation results of the application.
 
 <p align="center"><b>Video Analyzer on web simulator</b></p>
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%205/Documentation/VideoAnalyzer.JPG)
 
 <p align="center"><b>Video Analyzer on web simulator</b></p>
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%205/Documentation/VideoAnalyzer_nature_count.JPG)
 
 <p align="center"><b>Video Analyzer on web simulator</b></p>
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%205/Documentation/VideoAnalyzer_summary.JPG)
 
 
 </body>
