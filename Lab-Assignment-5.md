@@ -80,7 +80,7 @@
 * Following image indicates the corresponding output on server console.
 
 <p align="center"><b>Server console</b></p>
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%205/Documentation/Running_server.JPG)
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%205/Documentation/Output_on_server.JPG)
 
 <hr\>
 <hr\>
@@ -97,7 +97,12 @@
 
 
 <p align="center"><b>Entities on the agent </b></p>
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%205/Documentation/entities_created.JPG) 
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%205/Documentation/entities_created.JPG)
+ 
+* Generated JSON data while training the model.
+
+<p align="center"><b>JSON data from the application</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%205/Documentation/Json_data.JPG)
 
 * After training the model with the video summary requirements, we need to launch the application to the google web simulator. We can check the created application with voice and response in web simulator.Following screenshots indicate the web simulation results of the application.
 
