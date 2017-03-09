@@ -19,18 +19,18 @@
 </p>
 
 <p align="center"><b>Code to read Boston Dataset</b></p>
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%207/Documentation/Reading_Boston_data.png)
 
 <p align="center"><b>Dataset Details</b></p>
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%207/Documentation/Dataset_Details.png)
 
 * I have predicted the data using Linear Regression algorithm by using Tensorflow.
 
 <p align="center"><b>Training and Testing Results</b></p>
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%207/Documentation/Training_Testing_Results.png)
 
 <p align="center"><b>Graph plotted for training cost of the model</b></p>
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%207/Documentation/Plot_for_testing_data.png)
 
 
 <hr\>
