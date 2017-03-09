@@ -15,7 +15,9 @@
 <hr\>
 
 <h3>Dataset:</h3>
-<p> I have taken Boston Housing Data Set as the input dataset. It has 13 columns and 506 rows of data.
+<p> I have taken Boston Housing Data Set as the input dataset. It has 13 columns and 506 rows of data.But I have used only 
+one column from the given dataset. I have taken 'Average number of rooms per dwelling' as input variable and 'Price of the house' as the output variable.
+
 </p>
 
 <p align="center"><b>Code to read Boston Dataset</b></p>
@@ -29,6 +31,9 @@
 <p align="center"><b>Training and Testing Results</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%207/Documentation/Training_Testing_Results.png)
 
+
+
+* X coordinate implies Average number of rooms per dwelling and Y Coordinate implies Price of the house.
 <p align="center"><b>Graph plotted for training cost of the model</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%207/Documentation/Plot_for_testing_data.png)
 
