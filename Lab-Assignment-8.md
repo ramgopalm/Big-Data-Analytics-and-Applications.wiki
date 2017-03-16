@@ -18,41 +18,39 @@ b.Visualizations(Tensor Board): training and testing both. </p>
 </p>
 
 
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_graphs.png)
+<p><b>Code to convert the images like mnist data</b></p>
 
-<p align="center"><b>Code to convert the images like mnist data</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Code_convert_data.JPG)
 
 
-<p align="center"><b>Extracted Dataset</b></p>
+<p><b>Extracted Dataset</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Extracted_data_from_images.png)
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_graphs.png)
 
-<p align="center"><b>Training Results</b></p>
+<p><b>Training Results</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Training_Results.png)
 
-<p align="center"><b>Testing Results</b></p>
+<p><b>Testing Results</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Testing_Results.png)
 
-<p align="center"><b>Launching Visualization</b></p>
+<p><b>Launching Visualization</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Launching_Visualization.png)
 
-<p align="center"><b>Cross Entropy Visualization</b></p>
+<p><b>Cross Entropy Visualization</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_cross_entropy.png)
 
-<p align="center"><b>Histograms Visualization</b></p>
+<p><b>Histograms Visualization</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_Histograms_1.png)
 
-<p align="center"><b>Histograms Visualization</b></p>
+<p><b>Histograms Visualization</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_Histograms_2.png)
 
-<p align="center"><b>Distributions Visualizations</b></p>
+<p><b>Distributions Visualizations</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_Distributions_1.png)
 
-<p align="center"><b>Distributions Visualizations</b></p>
+<p><b>Distributions Visualizations</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_Distributions_2.png)
 
-<p align="center"><b>Graph Visualizations</b></p>
+<p><b>Graph Visualizations</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_graphs.png)
 
 <hr\>
@@ -64,23 +62,23 @@ b.Visualizations(Tensor Board): training and testing both. </p>
 <p> Developed the below cardboard application with 360 video. This app features Spatial audio and Head Tracking.
 Below screenshots are from the installed application.</p>
 
-<p align="center"><b>Installed application on mobile</b></p>
-![]()
+<p><b>Installed application on mobile</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Installed_app.png)
 
-<p align="center"><b>Application Home Page</b></p>
-![]()
+<p><b>Application Home Page</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Home_page.png)
 
-<p align="center"><b>360 video</b></p>
-![]()
+<p><b>360 video</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/VR_video_1.png)
 
-<p align="center"><b>360 video</b></p>
-![]()
+<p><b>360 video</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/VR_video_2.png)
 
-<p align="center"><b>360 video</b></p>
-![]()
+<p><b>360 video</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/VR_video_3.png)
 
-<p align="center"><b>360 video</b></p>
-![]()
+<p><b>360 video</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/VR_video_4.png)
 
 
 
