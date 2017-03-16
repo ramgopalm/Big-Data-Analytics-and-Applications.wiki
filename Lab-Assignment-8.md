@@ -14,40 +14,46 @@ b.Visualizations(Tensor Board): training and testing both. </p>
 <hr\>
 
 <h3>Dataset:</h3>
-<p> I have taken the COIL data set. This is Columbia University Image Library. This dataset contains around 100 objects and each image contains 360 views. 
+<p> I have taken the some images from COIL data set. This is Columbia University Image Library. This dataset contains around 100 objects and each image contains 360 views. I have taken only two 'car' and 'duck' images in training as well as test data.
 </p>
 
-<p align="center"><b>COIL Dataset</b></p>
-![]()
+<p align="center"><b>Dataset</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Input_dataset.png)
+
+<p align="center"><b>Code to convert the images like mnist data</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Code_convert_data.JPG)
+
 
 <p align="center"><b>Extracted Dataset</b></p>
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Extracted_data_from_images.png)
 
 
 <p align="center"><b>Training Results</b></p>
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Training_Results.png)
 
 <p align="center"><b>Testing Results</b></p>
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Testing_Results.png)
 
 <p align="center"><b>Launching Visualization</b></p>
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Launching_Visualization.png)
 
 <p align="center"><b>Cross Entropy Visualization</b></p>
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_cross_entropy.png)
 
 <p align="center"><b>Histograms Visualization</b></p>
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_Histograms_1.png)
 
 <p align="center"><b>Histograms Visualization</b></p>
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_Histograms_2.png)
 
 <p align="center"><b>Distributions Visualizations</b></p>
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_Distributions_1.png)
 
 <p align="center"><b>Distributions Visualizations</b></p>
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_Distributions_2.png)
 
+<p align="center"><b>Graph Visualizations</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_graphs.png)
 
 <hr\>
 <h2>Task 2:</h2>
