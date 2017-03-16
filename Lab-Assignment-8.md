@@ -4,10 +4,7 @@
 <b>Class Id:</b> 23 <br>
 <b>Student Id:</b> 16230843 <br>
 <b>Student Name:</b> Sri Sai Narayana Ram Gopal Mangena<br>
-
 <hr\>
-
-
 <hr\>
 <h2>Task 1:</h2>
 <h3> 1.TensorFlow Programming: </h3> 
@@ -17,25 +14,39 @@ b.Visualizations(Tensor Board): training and testing both. </p>
 <hr\>
 
 <h3>Dataset:</h3>
-<p> 
+<p> I have taken the COIL data set. This is Columbia University Image Library. This dataset contains around 100 objects and each image contains 360 views. 
 </p>
 
-<p align="center"><b>Code to read Boston Dataset</b></p>
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%207/Documentation/Reading_Boston_data.png)
+<p align="center"><b>COIL Dataset</b></p>
+![]()
 
-<p align="center"><b>Dataset Details</b></p>
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%207/Documentation/Dataset_Details.png)
-
-* I have predicted the data using Linear Regression algorithm by using Tensorflow.
-
-<p align="center"><b>Training and Testing Results</b></p>
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%207/Documentation/Training_Testing_Results.png)
+<p align="center"><b>Extracted Dataset</b></p>
+![]()
 
 
+<p align="center"><b>Training Results</b></p>
+![]()
 
-* X coordinate implies Average number of rooms per dwelling and Y Coordinate implies Price of the house.
-<p align="center"><b>Graph plotted for training cost of the model</b></p>
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%207/Documentation/Plot_for_testing_data.png)
+<p align="center"><b>Testing Results</b></p>
+![]()
+
+<p align="center"><b>Launching Visualization</b></p>
+![]()
+
+<p align="center"><b>Cross Entropy Visualization</b></p>
+![]()
+
+<p align="center"><b>Histograms Visualization</b></p>
+![]()
+
+<p align="center"><b>Histograms Visualization</b></p>
+![]()
+
+<p align="center"><b>Distributions Visualizations</b></p>
+![]()
+
+<p align="center"><b>Distributions Visualizations</b></p>
+![]()
 
 
 <hr\>
@@ -48,16 +59,22 @@ b.Visualizations(Tensor Board): training and testing both. </p>
 Below screenshots are from the installed application.</p>
 
 <p align="center"><b>Installed application on mobile</b></p>
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%207/Documentation/Cardboard_App.png)
+![]()
+
+<p align="center"><b>Application Home Page</b></p>
+![]()
 
 <p align="center"><b>360 video</b></p>
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%207/Documentation/Running_video_1.png)
+![]()
 
 <p align="center"><b>360 video</b></p>
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%207/Documentation/Running_video_2.png)
+![]()
 
 <p align="center"><b>360 video</b></p>
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%207/Documentation/Running_video_3.png)
+![]()
+
+<p align="center"><b>360 video</b></p>
+![]()
 
 
 
