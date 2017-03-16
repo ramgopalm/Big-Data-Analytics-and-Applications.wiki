@@ -33,11 +33,8 @@ b.Visualizations(Tensor Board): training and testing both. </p>
 
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Extracted_data_from_images.png)
 
-<p><b>Training Results</b></p>
 
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Training_Results.png)
-
-<p><b>Testing Results</b></p>
+<p><b>Testing Results: Accuracy of 90%</b></p>
 
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Testing_Results.png)
 
