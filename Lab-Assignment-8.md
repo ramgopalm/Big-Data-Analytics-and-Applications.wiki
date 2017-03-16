@@ -17,7 +17,7 @@ b.Visualizations(Tensor Board): training and testing both. </p>
 <p> I have taken the some images from COIL data set. This is Columbia University Image Library. This dataset contains around 100 objects and each image contains 360 views. I have taken only two 'car' and 'duck' images in training as well as test data.
 </p>
 
-<p align="center"><b>Dataset</b></p>
+
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_graphs.png)
 
 <p align="center"><b>Code to convert the images like mnist data</b></p>
