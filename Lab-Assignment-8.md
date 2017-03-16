@@ -20,6 +20,67 @@ b.Visualizations(Tensor Board): training and testing both. </p>
 <p align="center"><b>Dataset</b></p>
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_graphs.png)
 
+<p align="center"><b>Code to convert the images like mnist data</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Code_convert_data.JPG)
+
+
+<p align="center"><b>Extracted Dataset</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Extracted_data_from_images.png)
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_graphs.png)
+
+<p align="center"><b>Training Results</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Training_Results.png)
+
+<p align="center"><b>Testing Results</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Testing_Results.png)
+
+<p align="center"><b>Launching Visualization</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Launching_Visualization.png)
+
+<p align="center"><b>Cross Entropy Visualization</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_cross_entropy.png)
+
+<p align="center"><b>Histograms Visualization</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_Histograms_1.png)
+
+<p align="center"><b>Histograms Visualization</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_Histograms_2.png)
+
+<p align="center"><b>Distributions Visualizations</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_Distributions_1.png)
+
+<p align="center"><b>Distributions Visualizations</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_Distributions_2.png)
+
+<p align="center"><b>Graph Visualizations</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_graphs.png)
+
+<hr\>
+<h2>Task 2:</h2>
+<h3> 2.Cardboard Application: </h3> 
+<p> Develop a Cardboard App that is relevant to  your own project 360 Video Viewer with an additional features.  </p>
+<hr\>
+
+<p> Developed the below cardboard application with 360 video. This app features Spatial audio and Head Tracking.
+Below screenshots are from the installed application.</p>
+
+<p align="center"><b>Installed application on mobile</b></p>
+![]()
+
+<p align="center"><b>Application Home Page</b></p>
+![]()
+
+<p align="center"><b>360 video</b></p>
+![]()
+
+<p align="center"><b>360 video</b></p>
+![]()
+
+<p align="center"><b>360 video</b></p>
+![]()
+
+<p align="center"><b>360 video</b></p>
+![]()
 
 
 
