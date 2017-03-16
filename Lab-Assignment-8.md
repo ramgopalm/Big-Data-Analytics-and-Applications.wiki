@@ -24,33 +24,43 @@ b.Visualizations(Tensor Board): training and testing both. </p>
 
 
 <p><b>Extracted Dataset</b></p>
+
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Extracted_data_from_images.png)
 
 <p><b>Training Results</b></p>
+
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Training_Results.png)
 
 <p><b>Testing Results</b></p>
+
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Testing_Results.png)
 
 <p><b>Launching Visualization</b></p>
+
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Launching_Visualization.png)
 
 <p><b>Cross Entropy Visualization</b></p>
+
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_cross_entropy.png)
 
 <p><b>Histograms Visualization</b></p>
+
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_Histograms_1.png)
 
 <p><b>Histograms Visualization</b></p>
+
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_Histograms_2.png)
 
 <p><b>Distributions Visualizations</b></p>
+
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_Distributions_1.png)
 
 <p><b>Distributions Visualizations</b></p>
+
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_Distributions_2.png)
 
 <p><b>Graph Visualizations</b></p>
+
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_graphs.png)
 
 <hr\>
@@ -63,21 +73,27 @@ b.Visualizations(Tensor Board): training and testing both. </p>
 Below screenshots are from the installed application.</p>
 
 <p><b>Installed application on mobile</b></p>
+
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Installed_app.png)
 
 <p><b>Application Home Page</b></p>
+
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Home_page.png)
 
 <p><b>360 video</b></p>
+
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/VR_video_1.png)
 
 <p><b>360 video</b></p>
+
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/VR_video_2.png)
 
 <p><b>360 video</b></p>
+
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/VR_video_3.png)
 
 <p><b>360 video</b></p>
+
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/VR_video_4.png)
 
 
