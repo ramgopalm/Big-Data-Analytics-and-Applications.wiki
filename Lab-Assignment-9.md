@@ -7,98 +7,69 @@
 <hr\>
 <hr\>
 <h2>Task 1:</h2>
-<h3> 1.TensorFlow Programming: </h3> 
-<p> Write a TensorFlow program for the following Task. 
-a. Implement SoftMax Classification for Image Dataset that is not covered in class. Report accuracy,  
-b.Visualizations(Tensor Board): training and testing both. </p>
+<h3> TensorFlow Programming:</h3>
+
+<p>Write a TensorFlow program for the following Task. a.Implement a CNN model for image classification for the datasets that you consider relevant to your project. b.Report accuracy and time to build the CNN model. c.Visualizations (Tensor Board): training, loss, weights etc </p>
+
+<hr\>
 <hr\>
 
 <h3>Dataset:</h3>
-<p> I have taken the some images from COIL data set. This is Columbia University Image Library. This dataset contains around 100 objects and each image contains 360 views. I have taken only two 'car' and 'duck' images in training as well as test data.
+<p> I have taken the some part of Caltech101 data set. My dataset contains 4 different classes. The classes are 'lamp','laptop','pyramid' and 'watch'. I have taken 201 test images and 99 train images.
 </p>
 
-<p><b>Input Dataset</b></p>
 
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Input_dataset.png)
+<p><b>Following images shows the accuracy and running duration of the program. This model has an accuracy of 90% and it ran for almost 14 minutes.</b></p>
 
-<p> I have converted the given images to mnist like dataset using the following code.</p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%209/Documentation/CNN_results.JPG)
 
+<p><b>Following screenshots display the Tensorboard visualizations</b></p>
 
-<p><b>Code to convert the images like mnist data</b></p>
-
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Code_convert_data.JPG)
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%209/Documentation/Tensorboard_Graph.JPG)
 
 
-<p><b>Extracted Dataset</b></p>
-
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Extracted_data_from_images.png)
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%209/Documentation/Tensorboard_accuracy_convolution.JPG)
 
 
-<p><b>Testing Results: Accuracy of 90%</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%209/Documentation/Tensorboard_convolution_2.JPG)
 
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Testing_Results.png)
 
-<p><b>Launching Visualization</b></p>
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%209/Documentation/Tensorboard_convolutional_weights.JPG)
 
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Launching_Visualization.png)
 
-<p><b>Cross Entropy Visualization</b></p>
-
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_cross_entropy.png)
-
-<p><b>Histograms Visualization</b></p>
-
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_Histograms_1.png)
-
-<p><b>Histograms Visualization</b></p>
-
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_Histograms_2.png)
-
-<p><b>Distributions Visualizations</b></p>
-
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_Distributions_1.png)
-
-<p><b>Distributions Visualizations</b></p>
-
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_Distributions_2.png)
-
-<p><b>Graph Visualizations</b></p>
-
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/V_graphs.png)
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%209/Documentation/Tensorboard_cross_entropy.JPG)
 
 <hr\>
 <h2>Task 2:</h2>
-<h3> 2.Cardboard Application: </h3> 
-<p> Develop a Cardboard App that is relevant to  your own project 360 Video Viewer with an additional features.  </p>
+<h3> 2.Google Conversation Application: </h3> 
+<p> Develop a Web-based Application for Visual Question Answering that is relevant to your own project including the following featuresa.Google Conversation APIb.Question answering for imagesc.Connect it to Clarifai API or Spark API  </p>
 <hr\>
 
-<p> Developed the below cardboard application with 360 video. This app features Spatial audio and Head Tracking.
-Below screenshots are from the installed application.</p>
+<p> Developed a basic google conversation application using conversation API and it performs question answering system on images.</p>
 
-<p><b>Installed application on mobile</b></p>
+<p><b>Installed applications on heroku</b></p>
 
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Installed_app.png)
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%209/Documentation/Heroku_Apps.JPG)
 
-<p><b>Application Home Page</b></p>
+<p><b>Redirection website before starting the conversation</b></p>
 
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/Home_page.png)
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%209/Documentation/data_redirecting_site.JPG)
 
-<p><b>360 video</b></p>
+<p><b>Results displayed for batman search</b></p>
 
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/VR_video_1.png)
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%209/Documentation/batman_results.JPG)
 
-<p><b>360 video</b></p>
+<p><b>Results displayed for Ironman search</b></p>
 
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/VR_video_2.png)
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%209/Documentation/ironman_results.JPG)
 
-<p><b>360 video</b></p>
+<p><b>Results displayed for Superman search</b></p>
 
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/VR_video_3.png)
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%209/Documentation/superman_results.JPG)
 
-<p><b>360 video</b></p>
+<p><b>Results displayed for superheroes search</b></p>
 
-![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%208/Documentation/VR_video_4.png)
-
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%209/Documentation/superheroes_results.JPG)
 
 
 </body>
