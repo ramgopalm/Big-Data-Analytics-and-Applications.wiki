@@ -9,7 +9,7 @@
 <h2>Task 1:</h2>
 <h3> TensorFlow Programming:</h3>
 
-<p>Write a TensorFlow program for the following Task. a.Implement a CNN model for image classification for the datasets that you consider relevant to your project. b.Report accuracy and time to build the CNN model. c.Visualizations (Tensor Board): training, loss, weights etc </p>
+<p>Write a TensorFlow program for the following Task.<br\> a.Implement a CNN model for image classification for the datasets that you consider relevant to your project. <br\>b.Report accuracy and time to build the CNN model. <br\>c.Visualizations (Tensor Board): training, loss, weights etc </p>
 <hr\>
 <hr\>
 
@@ -40,7 +40,8 @@
 <hr\>
 <h2>Task 2:</h2>
 <h3> 2.Google Conversation Application: </h3> 
-<p> Develop a Web-based Application for Visual Question Answering that is relevant to your own project including the following featuresa.Google Conversation APIb.Question answering for imagesc.Connect it to Clarifai API or Spark API  </p>
+<p> Develop a Web-based Application for Visual Question Answering that is relevant to your own project including the following features<br\>
+a.Google Conversation API<br\>b.Question answering for images<br\>c.Connect it to Clarifai API or Spark API  </p>
 <hr\>
 
 <p> Developed a basic google conversation application using conversation API and it performs question answering system on images.</p>
