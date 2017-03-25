@@ -10,7 +10,6 @@
 <h3> TensorFlow Programming:</h3>
 
 <p>Write a TensorFlow program for the following Task. a.Implement a CNN model for image classification for the datasets that you consider relevant to your project. b.Report accuracy and time to build the CNN model. c.Visualizations (Tensor Board): training, loss, weights etc </p>
-
 <hr\>
 <hr\>
 
@@ -38,7 +37,6 @@
 
 
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%209/Documentation/Tensorboard_cross_entropy.JPG)
-
 <hr\>
 <h2>Task 2:</h2>
 <h3> 2.Google Conversation Application: </h3> 
