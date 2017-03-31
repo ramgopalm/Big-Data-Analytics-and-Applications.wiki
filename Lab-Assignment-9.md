@@ -70,5 +70,8 @@ a.Google Conversation API<br\>b.Question answering for images<br\>c.Connect it t
 
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%209/Documentation/superheroes_results.JPG)
 
+<p><b>Results displayed on redirecting site</b></p>
+
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%209/Documentation/results_on_redirecting_site.JPG)
 
 </body>
