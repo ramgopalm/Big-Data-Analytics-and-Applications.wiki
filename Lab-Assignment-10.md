@@ -19,54 +19,54 @@
 
 <p><b>Following images are part of dataset.</b></p>
 
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%2010/Documentation/dataset.JPG)
 
-<p><b>Following labels are generated after training the model.</b></p>
+<p><b>Labels generated after training the model.</b></p>
 
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%2010/Documentation/output_labels.JPG)
 
 <p><b>Generated Accuracy and confusion matrix</b></p>
 
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%2010/Documentation/accuracy_confusion_matrix.JPG)
 
 <p><b>Visualizations generated on Tensorboard.</b></p>
 
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%2010/Documentation/tensorboard_accuracy.JPG)
 
 
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%2010/Documentation/tensorboard_cross_entropy.JPG)
 
 
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%2010/Documentation/tensorboard_training_ops.JPG)
 
-<hr\>
-<h2>Task 2:</h2>
-<h3> 2.Google Conversation Application: </h3> 
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%2010/Documentation/tensorboard_maingraph.JPG)
+
+<h2>Task 2:</h2><hr\>
 <p> Develop a Web-based Application for Visual Question Answering that is relevant to your own project including the following features<br\>a.Web application for Visual Question answering <br\>b.Connect the web application to TensorFlow API</p>
 <hr\>
 
 
 <p><b>Instance of visual question answering system running on local host</b></p>
 
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%2010/Documentation/running_webpage_on_localhost.JPG)
 
 <p><b>Corresponding webpage</b></p>
 
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%2010/Documentation/webpage.JPG)
 
 <p><b>Prediction Result-1</b></p>
 
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%2010/Documentation/web_prediction_result.JPG)
 
 
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%2010/Documentation/prediction_result.JPG)
 
 <p><b>Prediction Result_2</b></p>
 
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%2010/Documentation/web_prediction_result_2.JPG)
 
 
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%2010/Documentation/prediction_result_2.JPG)
 
 
 </body>
