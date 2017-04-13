@@ -52,15 +52,15 @@
 
 <p><b>Installed applications on heroku</b></p>
 
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%2011/Documentation/apps_on_heroku.JPG)
 
 <p><b>Results page running on local host</b></p>
 
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%2011/Documentation/result_page.JPG)
 
 <p><b>Web simulator</b></p>
 
-![]()
+![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%2011/Documentation/Web_simulator.JPG)
 
 <p><b>Tried to implement a Q&A system in tensorflow by using the given code, but I was unable to retrieve results atleast once.</b></p>
 
