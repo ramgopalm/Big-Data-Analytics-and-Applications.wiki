@@ -43,8 +43,8 @@
 <p><b>Overall output for all the three images</b></p>
 
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%2011/Documentation/Overall_output.JPG)
-
 <hr\>
+
 <h2>Task 2:</h2>
 <h3> 2.Web based Q&A: </h3> 
 <p> Develop a web based question and answering system similar to that covered in class. <br\>b.Develop Q & A that is related to your project. </p>
@@ -62,7 +62,7 @@
 
 ![](https://github.com/ramgopalm/Big-Data-Analytics-and-Applications/blob/master/Lab%20Assignment%2011/Documentation/Web_simulator.JPG)
 
-<p><b>Tried to implement a Q&A system in tensorflow by using the given code, but I was unable to retrieve results atleast once.</b></p>
+<p><b>Tried to implement a Q&A system in tensorflow by using the given code, but I was unable to retrieve results.</b></p>
 
 
 
